@@ -1,0 +1,19 @@
+.browser-toolbar {
+    padding: 4px 6px;
+    border-bottom: 1px solid alpha(@borders, 0.7);
+}
+
+.inspector-panel {
+    border-top: 1px solid alpha(@borders, 0.9);
+}
+
+.error-text {
+    color: #c01c28;
+    font-size: 0.9em;
+}
+
+.auth-banner {
+    padding: 6px 10px;
+    background-color: alpha(@accent_bg_color, 0.12);
+    border-bottom: 1px solid alpha(@borders, 0.7);
+}
